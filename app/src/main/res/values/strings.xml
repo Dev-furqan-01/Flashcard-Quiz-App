@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Flashcard Quiz App</string>
+    <string name="add_deck">Add Deck</string>
+    <string name="deck_name">Deck Name</string>
+    <string name="save">Save</string>
+    <string name="add_flashcard">Add Flashcard</string>
+</resources>

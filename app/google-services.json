@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674837659624",
+    "project_id": "flashcard-quiz-app-5b086",
+    "storage_bucket": "flashcard-quiz-app-5b086.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674837659624:android:91c0de3405394b53d82e5d",
+        "android_client_info": {
+          "package_name": "com.example.flashcardquizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnQJu0uKeWagCt0jdcSKLovUleBZkjRHo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

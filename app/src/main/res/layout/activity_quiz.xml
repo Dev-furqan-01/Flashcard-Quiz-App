@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#AF4343"
+    android:padding="16dp">
+
+    <ImageView
+        android:layout_width="343dp"
+        android:layout_height="429dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="29dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="93dp"
+        android:background="@drawable/image" />
+
+    <TextView
+        android:id="@+id/question_text_view"
+        style="@style/CustomEditTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Question"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/answer_edit_text"
+        style="@style/CustomEditTextquestionStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/question_text_view"
+        android:layout_marginTop="16dp"
+        android:hint="Your answer" />
+
+    <Button
+        android:id="@+id/submit_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/answer_edit_text"
+        android:layout_marginTop="16dp"
+        android:text="Submit" />
+</RelativeLayout>
